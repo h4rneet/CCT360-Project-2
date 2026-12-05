@@ -14,6 +14,9 @@ function cardHTML(t) {
           <p>${t.category}</p>
           <p>${t.description}</p>
 
+          <a href="detail.html">Details</a>
+
+
           <button type="button"
             class="btn-solid theme-primary mt-auto save-btn${isSaved ? " is-saved" : ""}"
             data-id="${t.id}" aria-pressed="${isSaved}">${isSaved ? "Saved" : "Save"}</button>
@@ -23,14 +26,13 @@ function cardHTML(t) {
 }
 
 
-// - Draw the cards into #tourList with map and join.
+// - Draw the cards into #projectList with map and join.
 
 const projectList = document.querySelector("#projectList");
 
 projectList.innerHTML = projects.map(cardHTML).join("");
 
-// - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
-//   #savedCount always shows how many items are saved.
+
 
 projectList.addEventListener("click", event => {
 const btn = event.target.closest(".save-btn");
