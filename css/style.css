@@ -29,3 +29,13 @@
 .nav-bg{
   background-color:var(--nav-bg)
 }
+
+/*Custom CSS flexbox for footer styling*/
+.site-footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: #f6d5ec;
+  padding: 20px;
+}
