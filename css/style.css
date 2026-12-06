@@ -1,7 +1,7 @@
 
 :root {
---bs-primary-bg: #7a7049;
---bs-primary-fg: #f3e9e0;
+--bs-primary-bg: #e0d1ba;
+--bs-primary-fg: #403327;
 --bs-primary-fg-emphasis: #ebf7a0;
 --bs-primary-border: #bdae9a;
 --bs-primary-focus-ring: #e3ecca;
@@ -9,6 +9,9 @@
 
 --brand-color: #c25588;
 --nav-bg: #f6d5ec;
+
+--quick-facts-bg: #d6b0c2;
+--stitches-bg:  #e6eacd;
 }
 .btn-solid.theme-primary {
 --bs-theme-bg: #61442b;
@@ -37,5 +40,30 @@
   align-items: center;
 
   background-color: #f6d5ec;
+  padding: 20px;
+}
+
+@media (max-width:768px) {
+   .site-footer{
+        flex-direction: column;
+    }
+  
+}
+
+.sidebar-grid{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.quick-facts{
+  border-radius: 20px;
+  background-color: var(--quick-facts-bg);
+  padding: 20px;
+}
+
+.stitches-used{
+  border-radius: 20px;
+  background-color: var(--stitches-bg);
   padding: 20px;
 }
