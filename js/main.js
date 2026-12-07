@@ -1,5 +1,5 @@
 
-// - Hide note button (#noteBtn): toggle the class d-none on #note,
+// - Hide note button (#noteBtn):
 
 
 const note = document.querySelector("#note");
@@ -18,6 +18,8 @@ noteBtn.setAttribute("aria-expanded", !isHidden);
 
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
+
+// cards logic // 
 
 function cardHTML(t) {
   const isSaved = savedIds.includes(t.id);
@@ -59,6 +61,8 @@ const id = Number(btn.dataset.id);
 const isSaved = btn.classList.toggle("is-saved");
 btn.textContent = isSaved ? "Saved" : "Save";
 btn.setAttribute("aria-pressed", isSaved);
+
+// saved items counter // 
 
 if (isSaved) {
 savedIds.push(id);

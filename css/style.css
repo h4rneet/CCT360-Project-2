@@ -1,11 +1,11 @@
+/*overridden Bootstrap token values with CSS variables*/
 
 :root {
 --bs-primary-bg: #e0d1ba;
 --bs-primary-fg: #403327;
---bs-primary-fg-emphasis: #ebf7a0;
+--bs-primary-fg-emphasis: #f4f8da;
 --bs-primary-border: #bdae9a;
---bs-primary-focus-ring: #e3ecca;
---bs-primary-contrast: #ffffff;
+
 
 --brand-color: #c25588;
 --nav-bg: #f6d5ec;
@@ -34,6 +34,8 @@
 }
 
 /*Custom CSS flexbox for footer styling*/
+
+
 .site-footer{
   display: flex;
   justify-content: space-between;
@@ -53,6 +55,9 @@
     }
   
 }
+
+/*Custom CSS grid for sidebar styling*/
+
 
 .sidebar-grid{
   display: grid;
