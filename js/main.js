@@ -1,4 +1,21 @@
 
+// - Hide note button (#noteBtn): toggle the class d-none on #note,
+
+
+const note = document.querySelector("#note");
+const noteBtn = document.querySelector("#noteBtn");
+
+if (note && noteBtn) {
+noteBtn.addEventListener("click", () => {
+const isHidden = note.classList.toggle("d-none");
+noteBtn.textContent = isHidden ? "Show note" : "Hide note";
+noteBtn.setAttribute("aria-expanded", !isHidden);
+});
+}
+
+
+
+
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
 
@@ -30,9 +47,10 @@ function cardHTML(t) {
 
 const projectList = document.querySelector("#projectList");
 
+if (projectList) {
+
+
 projectList.innerHTML = projects.map(cardHTML).join("");
-
-
 
 projectList.addEventListener("click", event => {
 const btn = event.target.closest(".save-btn");
@@ -48,4 +66,18 @@ savedIds.push(id);
 savedIds.splice(savedIds.indexOf(id), 1);
 }
 savedCount.textContent = savedIds.length;
+});
+}
+
+// - Dark mode button (#themeBtn): switch data-bs-theme on <html>
+//   between "light" and "dark", change its text, and update aria-pressed.
+
+const themeBtn = document.querySelector("#themeBtn");
+
+themeBtn.addEventListener("click", () => {
+const root = document.documentElement;
+const goDark = root.getAttribute("data-bs-theme") !== "dark";
+root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
+themeBtn.setAttribute("aria-pressed", goDark);
 });

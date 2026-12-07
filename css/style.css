@@ -38,6 +38,9 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  text-align: center;
+  margin-top: auto;
+
 
   background-color: #f6d5ec;
   padding: 20px;
@@ -46,6 +49,7 @@
 @media (max-width:768px) {
    .site-footer{
         flex-direction: column;
+      
     }
   
 }
